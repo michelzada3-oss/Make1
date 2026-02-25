@@ -1,0 +1,7 @@
+{
+  "name": "MakeMatch",
+  "description": "Personalized AI makeup analysis and virtual try-on consultant.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
